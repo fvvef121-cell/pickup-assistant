@@ -1,0 +1,47 @@
+# Generated and machine-specific files
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+*.log
+*.hprof
+*.apk
+*.aab
+*.idsig
+*.zip
+*.7z
+
+# Credentials
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+*.dpapi
+*.lineage
+keystore.properties
+signing.properties
+
+# Never put real messages, exports or screenshots in this repository
+private/
+samples/
+真实短信内容/
+*.db
+*.db-*
+*.sqlite*
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.sms
+fixtures/*
+!fixtures/stage3.txt
+!fixtures/stage5.txt
+!fixtures/stage6.txt
+!fixtures/expected.json

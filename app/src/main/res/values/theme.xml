@@ -1,0 +1,7 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch</item>
+    </style>
+    <color name="launch">#FFFFFF</color>
+    <color name="icon_background">#FFEBCC</color>
+</resources>
