@@ -2,7 +2,14 @@
 
 一款在 Android 手机上离线整理快递取件码的应用。到驿站时按地点查看待取件，点一下复制取件码，拿齐后批量标记已取。遇到一条短信有多个码，应用会留给你核对。
 
-**[复制提示词，让自己的 Agent 从零实现](PROMPT.md)** · [自行构建](#自行构建) · [查看数据怎么处理](PRIVACY.md) · [核对应用权限](app/src/main/AndroidManifest.xml)
+## 两种使用方式
+
+| 我想做什么 | 从这里开始 |
+| --- | --- |
+| **直接安装** | [下载取件助手 1.0.0 APK](https://github.com/fvvef121-cell/pickup-assistant/releases/download/v1.0.0/pickup-assistant-1.0.0.apk)，在 Android 8.0 及以上的手机上打开安装。[查看版本说明与校验值](https://github.com/fvvef121-cell/pickup-assistant/releases/tag/v1.0.0) |
+| **让自己的 Agent 开发** | [复制完整提示词](PROMPT.md)，交给自己的编程 Agent 在空目录从零实现。无需下载本项目或提供真实短信。 |
+
+[查看数据怎么处理](PRIVACY.md) · [核对应用权限](app/src/main/AndroidManifest.xml) · [从源码构建](#自行构建)
 
 ## 先不用短信权限试一遍
 
@@ -10,7 +17,7 @@
 2. 点「保存包裹」。回到首页即可复制、搜索或标记已取。再粘贴同一条，短时间内不会重复新增。进「已领取」可以撤销。
 3. 试试「多码」和「验证码」。前者需要你核对，后者会跳过。也可以直接点「手动添加」。
 
-这些操作在飞行模式下也能用。**自动添加默认关闭，通知使用权可以一直关着。** 如果你希望完全控制安装包来源，可以自己编译。如果你希望自己决定每一行代码从哪来，可以只拿走 [七阶段开发提示词](PROMPT.md)，在空目录独立实现。两条路线都不需要把自己的短信发给别人。
+这些操作在飞行模式下也能用。**自动添加默认关闭，通知使用权可以一直关着。**
 
 ## 选一种适合你的录入方式
 
@@ -37,7 +44,7 @@
 ```
 
 - 试用包在 `app/build/outputs/apk/debug/app-debug.apk`，使用本机调试签名。
-- 未签名正式包在 `app/build/outputs/apk/release/app-release-unsigned.apk`。长期使用请在 Android Studio 为 Release 生成自己的签名 APK，妥善备份密钥。仓库不提供作者密钥或预编译 APK。
+- 未签名正式包在 `app/build/outputs/apk/release/app-release-unsigned.apk`。长期使用请在 Android Studio 为 Release 生成自己的签名 APK，妥善备份密钥。作者签名的安装包可在 [Releases](https://github.com/fvvef121-cell/pickup-assistant/releases) 下载。
 - 同一应用 ID、不同签名可能无法覆盖安装。已有重要记录时请勿为解决冲突而卸载或清空数据。
 - 测试只用 [模拟数据](fixtures) 和程序生成的输入。已有离线 Gradle 缓存时，可额外传入 `--offline -ProbolectricDir=/path/to/jars`，目录内需有 `android-all-instrumented-9-robolectric-4913185-2-i7.jar`。常规联网构建无需这个参数。
 
